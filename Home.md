@@ -1,4 +1,4 @@
-Welcome to the Eyes on Australian Forests Wiki! This Wiki serves as the comprehensive documentation for the Eyes on Australian Forests repository. Below, you'll find detailed information on how to install, configure, and use the repository for analyzing Australian forests using satellite data.
+Welcome to the Eyes on Australian Forests Wiki! This Wiki serves as the comprehensive documentation for the Eyes on Australian Forests repository. Below, you'll find detailed information on how to install, configure, and use the repository for analysing Australian forests using satellite data.
 
 **Overview**: Get an overview of the repository, including its purpose, features, and supported satellite imagery sources.
 
